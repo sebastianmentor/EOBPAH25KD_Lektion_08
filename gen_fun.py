@@ -28,11 +28,24 @@ print()
 
 my_loop_2 = my_range(10)
 print(my_loop_2)
-
-for tal in my_loop_2:
-    print(tal, end="->")
+my_loop_2_iterator = iter(my_loop_2)
+print(next(my_loop_2))
+# for tal in my_loop_2:
+#     print(tal, end="->")
 
 print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2))
+print(next(my_loop_2)) 
+
+# print(next(my_loop_2)) 
+for _ in my_loop_2:
+    print("Yeeeyy")
 
 
 def f(a, b, c):
